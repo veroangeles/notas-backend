@@ -1,0 +1,17 @@
+correr en terminal por primera vez
+npm init -y
+npm install express pg cors dotenv
+node server.js
+
+
+
+conectar mi git 
+git config --global user.email "tu_correo@ejemplo.com"
+git config --global user.name "TuNombreUsuario"
+
+git init
+git add .
+git commit -m "Primer commit: Estructura base del Backend y CRUD"
+git branch -M main
+git remote add origin https://github.com/Midarrag/notas-backend.git
+git push -u origin main
